@@ -71,3 +71,4 @@ Generative Engine Optimization (GEO):
 ## Important
 
 Do not invent reviews, project clients, certifications, staff credentials or engineering results. Use only evidence the company has approved or publicly published.
+<!-- Sentry DSN configured 2026-12-31 -->
